@@ -1,0 +1,60 @@
+Reset
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background-image: url("bgimage.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed; 
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  margin-left: 10%;
+  margin-top: 20px;
+  box-shadow: 20px white;
+  height: 90%;
+  width: 80%;
+  position: relative;
+  background-color: rgb(134, 5, 91);
+  color: white;
+ 
+}
+.container h1 {
+  background-color: black;
+  text-align: center;
+  width: 120px;
+  align-items: center; 
+  margin-left: 45%;
+}
+.article {
+  background-color: black;
+  color: white;
+  width: 100rem;
+}
+.container::after{
+  position: absolute;
+  content: '';
+  width: 300px;
+  height: 300px;
+  background-color: blue;
+  bottom: -10px;
+  left: -10px;
+  z-index: -1;
+}
+.container::before{
+  position: absolute;
+  content: '';
+  width: 300px;
+  height: 300px;
+  background-color: rgb(211, 17, 130);
+  top: -10px;
+  right: -10px;
+  z-index: -1;
+}
