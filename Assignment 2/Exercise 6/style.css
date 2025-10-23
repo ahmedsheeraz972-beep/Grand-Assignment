@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+
+
+}
+
+.box{
+    background-color: blue;
+    color: white;
+    padding: 30px;
+    width: 1000px;
+    display: flex;
+    justify-content: space-between;
+}
+.button{
+    align-items: center;
+    margin: 15px;
+    
+}
+.button button{border: 1px solid white;
+    background-color: blue;
+padding: 7px;
+color: white;
+border-radius: 5px;
+width: 80px;
+}
+

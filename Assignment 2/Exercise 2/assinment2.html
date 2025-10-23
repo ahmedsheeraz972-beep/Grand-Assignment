@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body {
+        margin: 5%;
+        padding: 0;
+        box-sizing: border-box;
+      background-color: rgb(57, 119, 119);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+        border: solid 1px gold;
+        box-shadow: yellow 10px 10px 20px 10px;
+        border-radius: 5px;
+        padding: 20px;
+        margin: 10px;
+      display: grid;
+      width: 90%;
+      height: 100vh;
+      color: white;
+      gap: 10px;
+      grid-template-columns: 2fr 1fr;
+      grid-template-rows: 100px 1fr 100px;
+      grid-template-areas:
+        "header header"
+        "mainarticle aside"
+        "footer footer";
+    }
+
+    .header {
+      background-color: brown;
+      grid-area: header;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 22px;
+      font-weight: bold;
+    }
+    /* .header span {
+        display: inline-block;
+      animation-name: moveleftright 6s ease-in-out infinite ;
+    }
+    @keyframes move text {
+    0% { 
+        transform: translateX (0);
+    }
+    50% {
+         transform: translateX (-60%);
+    }
+    100% {
+         transform: translateX (0);
+    }
+} */
+    .mainarticle {
+      grid-area: mainarticle;
+      grid-template-rows: repeat(6,1fr);
+      display: grid;
+      gap: 10px;
+      height: 100%;
+
+    }
+
+    .article {
+      background-color: lightgray;
+      color: black;
+      padding: 15px;
+      text-align: center;
+      font-weight: 500;
+    }
+
+    .aside {
+      background-color: lightblue;
+      grid-area: aside;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: black;
+    }
+
+    .footer {
+      background-color: brown;
+      grid-area: footer;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+      font-size: 20px;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">Header</div>
+
+    <div class="mainarticle">
+      <div class="article">Article 1</div>
+      <div class="article">Article 2</div>
+      <div class="article">Article 3</div>
+      <div class="article">Article 4</div>
+      <div class="article">Article 5</div>
+      <div class="article">Article 6</div>
+    </div>
+
+    <div class="aside">Aside</div>
+    <div class="footer">Footer</div>
+  </div>
+</body>
+</html>

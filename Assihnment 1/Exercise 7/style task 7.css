@@ -1,60 +1,70 @@
-Reset
-* {
+*body{
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-
-body {
-  height: 100vh;
-  background-image: url("bgimage.png");
+body{
+  background-image: url("background.jpeg");
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
-  background-attachment: fixed; 
-  justify-content: center;
-  align-items: center;
-}
-.container {
-  margin-left: 10%;
-  margin-top: 20px;
-  box-shadow: 20px white;
-  height: 90%;
-  width: 80%;
-  position: relative;
-  background-color: rgb(134, 5, 91);
-  color: white;
+  background-attachment: fixed;
  
 }
-.container h1 {
+/* page 3 */
+.heading h2{
+  color: white;
   background-color: black;
+  width: 17%;
+  padding: 5px;
   text-align: center;
-  width: 120px;
-  align-items: center; 
-  margin-left: 45%;
+  margin-left: 40%;
+  margin-top: 20%;
 }
-.article {
+.footer {
   background-color: black;
   color: white;
-  width: 100rem;
+  width: 100%;
+  text-align: center;
+  padding: 30px ;
+  position: fixed;
+  bottom: 0;
 }
-.container::after{
-  position: absolute;
-  content: '';
-  width: 300px;
-  height: 300px;
-  background-color: blue;
-  bottom: -10px;
-  left: -10px;
-  z-index: -1;
+/* page 2 */
+.heading2 h2{
+  color: black;
+  background-color: white;
+  width: 17%;
+  padding: 5px;
+  text-align: center;
+  margin-left: 40%;
+  margin-top: 10%;
 }
-.container::before{
-  position: absolute;
-  content: '';
-  width: 300px;
-  height: 300px;
-  background-color: rgb(211, 17, 130);
-  top: -10px;
-  right: -10px;
-  z-index: -1;
+.footer2 {
+  background-color: black;
+  color: white;
+  width: 100%;
+  text-align: center;
+  padding: 30px ;
+margin-top: 10%;
+
+}
+/* page 1 */
+.heading3 h2{
+  color: white;
+  background-color:black;
+  width: 17%;
+  padding: 5px;
+  text-align: center;
+  margin-left: 40%;
+  margin-top: 14%;
+}
+.footer3 {
+  background-color: black;
+  color: white;
+  width: 100%;
+  text-align: center;
+  padding: 30px ;
+margin-top: 15%;
+
 }

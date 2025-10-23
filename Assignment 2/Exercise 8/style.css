@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+  
+    background-color: rgb(149, 150, 150);
+}
+table {
+  border-collapse: separate;
+  border-spacing: 3px;
+ width: 60%;
+  margin: 13% auto ;
+  text-align: center;
+  border: 1px solid black;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 6px;
+}
+
+th {
+  background-color: black;
+  color: white;
+}
+
+
+.row1 td {
+  background-color: #e6e6e6; 
+}
+
+.row2 td {
+  background-color: #ffffff; 
+}
+
+
+.row3 td {
+  background-color: #9c9a9a; 
+}
+
+.row4 td {
+  background-color: #ffffff; 
+}
+.row3 :hover{
+    background-color: rgb(228, 40, 71);
+}
